@@ -5972,6 +5972,30 @@
    ],
    "visa_sponsorship": false
   },
+  "life-without-limits::MI::bariatric-surgeon": {
+   "archived": false,
+   "call_burden": null,
+   "city": "Muskegon",
+   "comp_max": null,
+   "comp_min": null,
+   "employer": "Life Without Limits",
+   "employment_model": "unknown",
+   "fellowship_required": false,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-16",
+   "mbsaqip_mentioned": false,
+   "posted_date": "2026-12-07",
+   "repost_count": 0,
+   "robotics_mentioned": false,
+   "source": "asmbs",
+   "state": "MI",
+   "summary": "Bariatric surgeon role at Life Without Limits in Muskegon, MI. Limited details provided.",
+   "title": "Bariatric Surgeon",
+   "urls": [
+    "https://asmbs.users.membersuite.com/community/career-center/job-details/05885462-00d3-c666-fade-0b4a739c5f1c/job-detail"
+   ],
+   "visa_sponsorship": false
+  },
   "lifepoint-health-raleigh-general-hospital::WV::general-surgeon": {
    "announced": true,
    "archived": true,
@@ -10450,7 +10474,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-16T04:41:41Z",
+  "last_run": "2026-12-16T19:47:48Z",
   "sample": false
  }
 }
