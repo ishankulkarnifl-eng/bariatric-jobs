@@ -5982,7 +5982,7 @@
    "employment_model": "unknown",
    "fellowship_required": false,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-12-07",
    "repost_count": 0,
@@ -9455,7 +9455,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-08-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-08-12",
    "repost_count": 1,
@@ -9481,10 +9481,10 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-09-25",
-   "repost_count": 2,
+   "repost_count": 3,
    "robotics_mentioned": false,
    "source": "usajobs",
    "state": "AZ",
@@ -9493,7 +9493,8 @@
    "urls": [
     "https://www.usajobs.gov:443/job/887137300",
     "https://www.usajobs.gov:443/job/893091900",
-    "https://www.usajobs.gov:443/job/894416100"
+    "https://www.usajobs.gov:443/job/894416100",
+    "https://www.usajobs.gov:443/job/897660500"
    ],
    "visa_sponsorship": false
   },
@@ -9654,7 +9655,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-09-29",
    "repost_count": 0,
@@ -10474,7 +10475,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-22T17:14:15Z",
+  "last_run": "2026-12-23T17:00:38Z",
   "sample": false
  }
 }
