@@ -5982,7 +5982,7 @@
    "employment_model": "unknown",
    "fellowship_required": false,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-12-07",
    "repost_count": 0,
@@ -9455,7 +9455,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-08-12",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-08-12",
    "repost_count": 1,
@@ -9481,7 +9481,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-09-25",
    "repost_count": 3,
@@ -9549,7 +9549,7 @@
   },
   "veterans-health-administration::LA::general-surgeon": {
    "announced": true,
-   "archived": false,
+   "archived": true,
    "call_burden": null,
    "city": "Shreveport",
    "comp_max": 400000,
@@ -9655,7 +9655,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-09-29",
    "repost_count": 0,
@@ -10475,7 +10475,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-25T16:57:13Z",
+  "last_run": "2026-12-26T16:02:36Z",
   "sample": false
  }
 }
