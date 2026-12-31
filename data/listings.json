@@ -5138,6 +5138,31 @@
    ],
    "visa_sponsorship": false
   },
+  "houston-surgical-weight-loss::TX::bariatric-surgeon": {
+   "announced": true,
+   "archived": false,
+   "call_burden": null,
+   "city": "Spring",
+   "comp_max": null,
+   "comp_min": null,
+   "employer": "Houston Surgical Weight Loss",
+   "employment_model": "private_practice",
+   "fellowship_required": false,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mbsaqip_mentioned": false,
+   "posted_date": null,
+   "repost_count": 0,
+   "robotics_mentioned": false,
+   "source": "asmbs",
+   "state": "TX",
+   "summary": "Bariatric surgeon role at Houston Surgical Weight Loss in Spring, TX. Limited details provided.",
+   "title": "Bariatric Surgeon",
+   "urls": [
+    "https://asmbs.users.membersuite.com/community/career-center/job-details/05885462-00d3-c63c-3a24-0b4a8c880e62/job-detail"
+   ],
+   "visa_sponsorship": false
+  },
   "houston-surgical-weight-loss::TX::general-and-bariatric-surgeon": {
    "announced": true,
    "archived": true,
@@ -5982,7 +6007,7 @@
    "employment_model": "unknown",
    "fellowship_required": false,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-12-07",
    "repost_count": 0,
@@ -9455,7 +9480,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-08-12",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-08-12",
    "repost_count": 1,
@@ -9481,7 +9506,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-09-25",
    "repost_count": 3,
@@ -10475,7 +10500,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-30T20:36:28Z",
+  "last_run": "2026-12-31T17:36:59Z",
   "sample": false
  }
 }
