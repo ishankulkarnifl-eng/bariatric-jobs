@@ -5149,7 +5149,7 @@
    "employment_model": "private_practice",
    "fellowship_required": false,
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "mbsaqip_mentioned": false,
    "posted_date": null,
    "repost_count": 0,
@@ -6007,7 +6007,7 @@
    "employment_model": "unknown",
    "fellowship_required": false,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-12-07",
    "repost_count": 0,
@@ -9480,7 +9480,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-08-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-08-12",
    "repost_count": 1,
@@ -9506,7 +9506,7 @@
    "employment_model": "hospital_employed",
    "fellowship_required": false,
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "mbsaqip_mentioned": false,
    "posted_date": "2026-09-25",
    "repost_count": 3,
@@ -10500,7 +10500,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-31T17:36:59Z",
+  "last_run": "2027-01-01T17:51:55Z",
   "sample": false
  }
 }
